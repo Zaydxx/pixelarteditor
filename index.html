@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Pixel Art Maker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Pixel Art Maker</h1>
+
+  <div class="container">
+
+    <div class="sidebar">
+
+      <h3>Tools</h3>
+      <button id="pencil" class="tool active">✏️ Pencil</button>
+      <button id="eraser" class="tool">🧽 Eraser</button>
+      <button id="fill" class="tool">🪣 Fill</button>
+
+      <h3>Colors</h3>
+      <div class="colors">
+        <button class="color" title="black" style="background-color: black"></button>
+        <button class="color" title="white" style="background-color: white"></button>
+        <button class="color" title="red" style="background-color: red"></button>
+        <button class="color" title="orange" style="background-color: orange"></button>
+        <button class="color" title="yellow" style="background-color: yellow"></button>
+        <button class="color" title="lime" style="background-color: lime"></button>
+        <button class="color" title="green" style="background-color: green"></button>
+        <button class="color" title="cyan" style="background-color: cyan"></button>
+        <button class="color" title="blue" style="background-color: blue"></button>
+        <button class="color" title="purple" style="background-color: purple"></button>
+        <button class="color" title="pink" style="background-color: hotpink"></button>
+        <button class="color" title="brown" style="background-color: saddlebrown"></button>
+        <button class="color" title="gray" style="background-color: gray"></button>
+        <button class="color" title="skin" style="background-color: peachpuff"></button>
+        <button class="color" title="sky blue" style="background-color: skyblue"></button>
+        <button class="color" title="gold" style="background-color: gold"></button>
+      </div>
+
+      <p>
+        Custom: <input type="color" id="customColor" value="#000000">
+      </p>
+
+      <p>
+        Current: <span id="currentColorBox"></span>
+      </p>
+
+      <h3>Grid Size</h3>
+      <select id="sizeSelect">
+        <option value="8">8 x 8</option>
+        <option value="16" selected>16 x 16</option>
+        <option value="32">32 x 32</option>
+      </select>
+
+      <br><br>
+      <button id="clearBtn" onclick="clearGrid()">🗑️ Clear</button>
+      <button id="downloadBtn">💾 Download PNG</button>
+
+    </div>
+
+    <div id="grid"></div>
+
+  </div>
+
+  <p class="footer" style="font-size: 13px;">made with ❤️ by zayd</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
